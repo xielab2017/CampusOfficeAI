@@ -74,4 +74,3 @@ This is an independent community project and is not affiliated with or endorsed 
 ## License
 
 Project-authored code and documentation are released under Apache License 2.0. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
